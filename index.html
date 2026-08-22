@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Paraveda · Command Center</title>
+<meta http-equiv="refresh" content="2; url=CRM.html" />
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;display:grid;place-items:center;
+    background:
+      radial-gradient(900px 460px at 80% -10%, rgba(99,102,241,.22), transparent 60%),
+      radial-gradient(800px 420px at 10% 110%, rgba(6,182,212,.16), transparent 60%),
+      linear-gradient(180deg,#050810,#070d1b 45%,#04070f);
+    color:#e8eefc;
+    font-family:"Segoe UI",system-ui,-apple-system,Tahoma,Arial,sans-serif;
+    overflow:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(126,161,224,.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(126,161,224,.06) 1px, transparent 1px);
+    background-size:44px 44px;
+    mask-image:radial-gradient(900px 600px at 50% 40%, #000 30%, transparent 90%);
+    -webkit-mask-image:radial-gradient(900px 600px at 50% 40%, #000 30%, transparent 90%);
+  }
+  .box{text-align:center;position:relative;padding:40px 28px}
+  .logo{
+    width:74px;height:74px;margin:0 auto 20px;border-radius:20px;
+    display:grid;place-items:center;font-size:34px;
+    background:linear-gradient(135deg,#6366f1,#8b5cf6,#06b6d4);
+    box-shadow:0 0 34px rgba(99,102,241,.55), inset 0 0 16px rgba(255,255,255,.25);
+    animation:pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse{0%,100%{box-shadow:0 0 22px rgba(99,102,241,.45)}50%{box-shadow:0 0 44px rgba(34,211,238,.6)}}
+  h1{margin:0 0 6px;font-size:30px;letter-spacing:.02em}
+  h1 b{background:linear-gradient(90deg,#22d3ee,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+  p{margin:4px 0;color:#8fa1c0;font-size:14px}
+  .bar{width:220px;height:4px;margin:26px auto 0;border-radius:4px;background:rgba(126,161,224,.12);overflow:hidden}
+  .bar i{display:block;height:100%;width:40%;border-radius:4px;background:linear-gradient(90deg,#22d3ee,#8b5cf6);animation:load 1.6s ease-in-out infinite}
+  @keyframes load{0%{transform:translateX(-120%)}100%{transform:translateX(320%)}}
+  a{color:#7fd7e8;text-decoration:none;border-bottom:1px dashed rgba(127,215,232,.5)}
+</style>
+</head>
+<body>
+  <div class="box">
+    <div class="logo">📊</div>
+    <h1>Paraveda · <b>Command Center</b></h1>
+    <p>جاري فتح لوحة القيادة… — Ouverture du Command Center…</p>
+    <p style="font-size:12px;color:#5f7398">إذا لم يتم التحويل تلقائيًا: <a href="CRM.html">افتح CRM.html</a></p>
+    <div class="bar"><i></i></div>
+  </div>
+</body>
+</html>
